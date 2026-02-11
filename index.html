@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصنع النخبة | للأبواب والشبابيك</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">نافذة الإبداع</div>
+        <nav>
+            <ul>
+                <li><a href="#"><i class="fas fa-home"></i> الرئيسية</a></li>
+<li><a href="#store"><i class="fas fa-store"></i> المتجر</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <h1>حلول الألمنيوم و الـ PVC العصرية</h1>
+        <p>جودة، متانة، وتصاميم تناسب ذوقك</p>
+    </section>
+
+    <section class="admin-panel">
+    <h2>إضافة منتج جديد للمتجر</h2>
+    <form id="productForm">
+        <input type="text" id="pName" placeholder="اسم المنتج (مثلاً: باب ألمنيوم)" required>
+        <select id="pMaterial">
+            <option value="ألمنيوم">ألمنيوم</option>
+            <option value="بلاستيك PVC">بلاستيك PVC</option>
+        </select>
+        <input type="number" id="pPrice" placeholder="السعر بالريال" required>
+        <button type="submit">إضافة المنتج الآن</button>
+    </form>
+</section>
+
+    <main id="store">
+        <h2 class="section-title">منتجاتنا المختارة</h2>
+        <div class="products-container" id="productsList">
+            <div class="product-card">
+                <div class="img-box">صورة المنتج</div>
+                <h3>شباك ألمنيوم ملكي</h3>
+                <p>عزل حراري ممتاز بنظام دبل جلاس</p>
+                <div class="price">750 ريال</div>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+        </div>
+        <h2 class="section-title">منتجاتنا المتاحة</h2>
+    <div class="products-container" id="productsList">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <a href="https://wa.me/9647508757442" class="whatsapp-btn" target="_blank">
+    <i class="fab fa-whatsapp"></i> تواصل معنا
+</a>
+</body>
+</html>

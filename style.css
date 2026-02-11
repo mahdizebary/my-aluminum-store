@@ -1,0 +1,180 @@
+/* إعدادات عامة */
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Tahoma', sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+}
+
+/* القائمة العلوية */
+header {
+    background-color: #1a252f;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* قسم الترحيب */
+.hero-section {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* تنسيق الكروت */
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.img-box {
+    background-color: #eee;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.add-to-cart {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.admin-panel {
+    background-color: #ecf0f1;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#productForm {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#productForm input, #productForm select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#productForm button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#productForm button:hover {
+    background-color: #3498db;
+}
+/* شاشات الهواتف والأجهزة اللوحية */
+@media (max-width: 768px) {
+    
+    /* 1. جعل القائمة العلوية عمودية بدلاً من أفقية */
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        gap: 10px;
+    }
+
+    /* 2. تصغير حجم الخط في العنوان الرئيسي */
+    .hero-section h1 {
+        font-size: 1.5rem;
+    }
+
+    /* 3. جعل نموذج الإضافة يأخذ كامل عرض الشاشة */
+    #productForm {
+        flex-direction: column;
+    }
+
+    #productForm input, #productForm select, #productForm button {
+        width: 100%;
+    }
+
+    /* 4. جعل المنتجات تظهر فوق بعضها (بطاقة واحدة في الصف) */
+    .products-container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+}
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: #25d366;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.whatsapp-btn i {
+    font-size: 1.5rem;
+}
+
+.whatsapp-btn:hover {
+    background-color: #128c7e;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
